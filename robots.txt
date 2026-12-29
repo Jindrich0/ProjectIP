@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /adminpanel/
+Disallow: /persacc/
+Disallow: /auth/
+
+Sitemap: http://jindrikw.beget.tech/sitemap.xml
